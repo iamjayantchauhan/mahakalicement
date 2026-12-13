@@ -1,0 +1,11 @@
+{
+  "name": "મહાકાલી સિમેન્ટ પ્રોડક્ટ્સ",
+  "short_name": "MCP",
+  "icons": [
+    { "src": "assets/images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#1f2326",
+  "background_color": "#1f2326",
+  "display": "browser"
+}
